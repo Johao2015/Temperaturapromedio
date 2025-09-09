@@ -13,4 +13,4 @@ El código contiene:
 3. Los resultados se mostrarán en consola.
 
 ## Autor
-- Freddy Flores
+- Johao Flores
